@@ -417,7 +417,7 @@ in `docs/evidence/`.
 Five of these were found before they reached a claim. Two were not - errors 6 and 7 were
 published first and retracted after. Recording them is not throat-clearing: a measurement
 apparatus that has never caught itself being wrong has not been tested, and an apparatus
-that has only ever caught itself in private has not been tested in public
+that has only ever caught itself in private has not been tested in public.
 
 
 **Counting convention.** Three quantities appear in this repository and they are not
