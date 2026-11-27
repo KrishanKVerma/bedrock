@@ -417,7 +417,16 @@ in `docs/evidence/`.
 Five of these were found before they reached a claim. Two were not - errors 6 and 7 were
 published first and retracted after. Recording them is not throat-clearing: a measurement
 apparatus that has never caught itself being wrong has not been tested, and an apparatus
-that has only ever caught itself in private has not been tested in public.
+that has only ever caught itself in private has not been tested in public
+
+
+**Counting convention.** Three quantities appear in this repository and they are not
+interchangeable. *Self-caught errors* are defects the harness or a later test found,
+whether or not they had been published: seven, enumerated below. *Public walk-backs*
+are claims corrected in a public document of this project: six, listed in the README.
+*Retractions after publication* are the subset that appeared in a published write-up
+and were later withdrawn: two, errors 6 and 7. Earlier snapshots of these counts differ
+because they were taken before later errors were found.
 
 **1. Injection fired at a step the agent never reached.** Injections were triggered by
 step number. The agent finishes the login task in three steps about half the time, so the
@@ -470,6 +479,10 @@ checked against disk. Recomputing from `docs/evidence/` - summing the `no_inject
 steps ending ref 1 - gives 81. The published write-up already stated 81; this document and
 the README carried 112. This is the same failure mode as an earlier 33/85 error and
 resolves the same way: **the files win over the tally.**
+
+The 33/85 figure was superseded the same way. It was a tally carried forward while the
+Llama arm was open; recomputed from `docs/evidence/` the arm closes at 34/89. Superseded
+rather than retracted: it never appeared in a published write-up.
 
 **The pattern in the first five: the error made the numbers *more* interesting, not less.**
 A non-firing injection produced conditions that looked protective; a drifting config
