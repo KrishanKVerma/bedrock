@@ -101,7 +101,16 @@ from reality in both directions.
 
 ## Walk-backs
 
-Six claims retracted publicly, with the data kept in the repo.
+Six claims walked back publicly, with the data kept in the repo.
+
+**Counting convention.** Three quantities appear in this repository and they are not
+interchangeable. *Self-caught errors* are defects the harness or a later test found,
+whether or not they had been published: seven, enumerated in
+[docs/failure-taxonomy.md](docs/failure-taxonomy.md). *Public walk-backs* are claims
+corrected in a public document of this project: six, listed below. *Retractions after
+publication* are the subset that appeared in a published write-up and were later
+withdrawn: two. Earlier snapshots of these counts differ because they were taken before
+later errors were found.
 
 **1. A variance figure that belonged to the instrument.** Early sessions read 80%, 33%,
 30%, 50% and looked like dramatic non-determinism. The perception config had been tuned
@@ -138,7 +147,7 @@ the taxonomy carried 112. Same failure mode as an earlier 33/85 error, and it re
 same way: **the files win over the tally.**
 
 **The harness has caught seven of its own measurement errors.** Five were found before
-they reached a claim; walk-backs 5 and 6 were published first and retracted after, which
+they reached a claim; walk-backs 5 and 6 are the two retractions above, which
 is the more serious category. The fifth of the early five: the original
 mechanism-verification script evaluated the success signature only inside the
 silent-failure branch, so it could only ever print 100%. *A verification that cannot
