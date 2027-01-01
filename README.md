@@ -183,7 +183,7 @@ first target: flag actions that revert the postcondition the agent is working to
 Groq removed `llama-3.3-70b-versatile` from its API while this project was running. Every
 number in the mechanism section was measured on it. **That arm is closed at 89 runs and
 cannot be extended**, and the planned hardening phase — add a fix, measure before and
-after — is no longer possible, because no available model exhibits the failure to fix.
+after — was not done, because no other model I measured on this task showed the failure. The Llama 3.3 70B weights are public, so the model can still be run through another host. I have not tested whether the failure appears there.
 
 Stated rather than hidden, because it is the sharpest available illustration of what this
 repo argues: a reliability number measured on a provider-hosted model is contingent on

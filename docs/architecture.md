@@ -147,9 +147,9 @@ The intended method:
 4. Re-measure; report before/after
 5. Publish what held and what didn't
 
-Steps 1, 2, and 5 were completed. **Steps 3 and 4 are not possible.** Groq retired
+Steps 1, 2, and 5 were completed. **Steps 3 and 4 were not done.** Groq retired
 `llama-3.3-70b-versatile` — the only model measured that exhibits the silent-failure
-mechanism — partway through the work. There is no available model to harden against, so
+mechanism — partway through the work. No other model I measured showed it, and I have not rerun the public weights on another host, so
 there is no before/after to report.
 
 That is a limitation of the result and also a finding about the method: a reliability
