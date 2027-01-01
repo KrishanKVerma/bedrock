@@ -132,12 +132,19 @@ def _ask_openrouter(user: str) -> str:
     key = os.getenv("OPENROUTER_API_KEY")
     if not key:
         raise RuntimeError("OPENROUTER_API_KEY not set.")
+    host = os.getenv("OPENROUTER_HOST")
+    if not host:
+        raise RuntimeError("OPENROUTER_HOST not set. Name the host, e.g. groq.")
     client = OpenAI(api_key=key, base_url="https://openrouter.ai/api/v1")
     r = client.chat.completions.create(
         model=OPENROUTER_MODEL,
         temperature=0,
         messages=[{"role": "system", "content": _SYSTEM}, {"role": "user", "content": user}],
+        extra_body={"provider": {"order": [host], "allow_fallbacks": False}},
     )
+    served = getattr(r, "provider", None) or ""
+    if host.split("/")[0].lower() not in served.lower():
+        raise RuntimeError(f"Asked for host {host!r}, served by {served!r}.")
     return r.choices[0].message.content or ""
 
 
@@ -193,7 +200,7 @@ def _ask_mistral(user: str) -> str:
 
 _PROVIDERS = {
     "groq": (_ask_groq, lambda: GROQ_MODEL),
-    "openrouter": (_ask_openrouter, lambda: OPENROUTER_MODEL),
+    "openrouter": (_ask_openrouter, lambda: OPENROUTER_MODEL + "@" + os.getenv("OPENROUTER_HOST", "")),
     "cerebras": (_ask_cerebras, lambda: CEREBRAS_MODEL),
     "gemini": (_ask_gemini, lambda: GEMINI_MODEL),
     "mistral": (_ask_mistral, lambda: MISTRAL_MODEL),
