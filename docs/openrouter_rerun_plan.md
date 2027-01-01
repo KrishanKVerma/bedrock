@@ -18,3 +18,5 @@ Written 1 January 2027, before any counted run.
 **Known limits.** Groq through OpenRouter may not be the same deployment as the retired direct endpoint. Runs at temperature 0 on one host may not be independent, so the interval may be too narrow.
 
 **Already seen.** One setup run on an unpinned host, which passed. It is not counted. One setup run per pinned host will follow and will not be counted either.
+
+**Status, 1 January 2027.** Not run. Both pinned hosts need paid credit. Neither setup run completed, so there are no results to report.
