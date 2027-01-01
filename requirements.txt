@@ -1,3 +1,5 @@
 playwright
 google-genai
 python-dotenv
+groq
+openai
