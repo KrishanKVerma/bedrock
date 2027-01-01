@@ -37,7 +37,7 @@ GROQ_MODEL = "openai/gpt-oss-120b"
 OPENROUTER_MODEL = "meta-llama/llama-3.3-70b-instruct"
 CEREBRAS_MODEL = "gpt-oss-120b"
 GEMINI_MODEL = "gemini-3.5-flash"
-MISTRAL_MODEL = "mistral-small-latest"
+MISTRAL_MODEL = "mistral-small-latest"  # Unpinned alias, used for the published runs. Pin a dated version for new ones.
 
 # Which provider AND model served the most recent call. Recorded into run logs.
 last_provider: str = "none"
